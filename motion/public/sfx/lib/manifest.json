@@ -23,10 +23,10 @@
   },
   {
    "file": "sfx/lib/whoosh-4.wav",
-   "peak": 0.175,
-   "dur": 0.6,
-   "credit": "\"Swishes_13_fast.wav\" by videofueralle (CC0)",
-   "url": "https://freesound.org/s/614151/"
+   "peak": 0.031,
+   "dur": 0.207,
+   "credit": "\"UI Hover Micro Swish\" by Qvantor (CC0)",
+   "url": "https://freesound.org/s/878248/"
   }
  ],
  "swipe-up": [
@@ -46,10 +46,10 @@
   },
   {
    "file": "sfx/lib/swipe-up-3.wav",
-   "peak": 0.368,
-   "dur": 0.5,
-   "credit": "\"Swoosh test C\" by cabled_mess (CC0)",
-   "url": "https://freesound.org/s/352975/"
+   "peak": 0.031,
+   "dur": 0.207,
+   "credit": "\"UI Hover Micro Swish\" by Qvantor (CC0)",
+   "url": "https://freesound.org/s/878248/"
   }
  ],
  "impact": [
@@ -190,13 +190,6 @@
    "dur": 1,
    "credit": "\"GASP_UI_Alert_2.wav\" by Rob_Marion (CC0)",
    "url": "https://freesound.org/s/542042/"
-  },
-  {
-   "file": "sfx/lib/notify-2.wav",
-   "peak": 0.125,
-   "dur": 1,
-   "credit": "\"Ringtone:  Alert (fast)\" by knufds (CC0)",
-   "url": "https://freesound.org/s/633161/"
   }
  ],
  "success": [
@@ -209,10 +202,10 @@
   },
   {
    "file": "sfx/lib/success-2.wav",
-   "peak": 0.064,
-   "dur": 0.307,
-   "credit": "\"correct\" by ertfelda (CC0)",
-   "url": "https://freesound.org/s/243701/"
+   "peak": 0.718,
+   "dur": 1.2,
+   "credit": "\"XP Gain\" by Qvantor (CC0)",
+   "url": "https://freesound.org/s/878620/"
   }
  ],
  "error": [

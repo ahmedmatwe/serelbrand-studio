@@ -3,10 +3,10 @@
 - sfx/lib/whoosh-1.wav: "Fast Page Turn - 3" by SpaceJoe (CC0) — https://freesound.org/s/484909/
 - sfx/lib/whoosh-2.wav: "Fast Page Turn - 2" by SpaceJoe (CC0) — https://freesound.org/s/484908/
 - sfx/lib/whoosh-3.wav: "swoosh_bamboo_05" by Evan_McLoud (CC0) — https://freesound.org/s/850168/
-- sfx/lib/whoosh-4.wav: "Swishes_13_fast.wav" by videofueralle (CC0) — https://freesound.org/s/614151/
+- sfx/lib/whoosh-4.wav: "UI Hover Micro Swish" by Qvantor (CC0) — https://freesound.org/s/878248/
 - sfx/lib/swipe-up-1.wav: "swoop2g.flac" by Streety (CC0) — https://freesound.org/s/30241/
 - sfx/lib/swipe-up-2.wav: "swoop1.flac" by Streety (CC0) — https://freesound.org/s/30240/
-- sfx/lib/swipe-up-3.wav: "Swoosh test C" by cabled_mess (CC0) — https://freesound.org/s/352975/
+- sfx/lib/swipe-up-3.wav: "UI Hover Micro Swish" by Qvantor (CC0) — https://freesound.org/s/878248/
 - sfx/lib/impact-1.wav: "hit - metallic - trailer - metal fender 01.wav" by Anthousai (CC0) — https://freesound.org/s/406560/
 - sfx/lib/impact-2.wav: "hit - metallic - trailer - metal fender 02.wav" by Anthousai (CC0) — https://freesound.org/s/406559/
 - sfx/lib/impact-3.wav: "BRAAMS HIT - 2" by XHALE303 (CC0) — https://freesound.org/s/592039/
@@ -25,8 +25,7 @@
 - sfx/lib/cash-1.wav: "Cash Register Fake.wav" by CapsLok (CC0) — https://freesound.org/s/184438/
 - sfx/lib/cash-2.wav: "Mechanical1.wav" by BMacZero (CC0) — https://freesound.org/s/94120/
 - sfx/lib/notify-1.wav: "GASP_UI_Alert_2.wav" by Rob_Marion (CC0) — https://freesound.org/s/542042/
-- sfx/lib/notify-2.wav: "Ringtone:  Alert (fast)" by knufds (CC0) — https://freesound.org/s/633161/
 - sfx/lib/success-1.wav: "ding.wav" by mark205 (CC0) — https://freesound.org/s/580649/
-- sfx/lib/success-2.wav: "correct" by ertfelda (CC0) — https://freesound.org/s/243701/
+- sfx/lib/success-2.wav: "XP Gain" by Qvantor (CC0) — https://freesound.org/s/878620/
 - sfx/lib/error-1.wav: "ui-mistake.wav" by StavSounds (CC0) — https://freesound.org/s/701703/
 - sfx/lib/error-2.wav: "DenyMachine.wav" by deoking (CC0) — https://freesound.org/s/411695/
